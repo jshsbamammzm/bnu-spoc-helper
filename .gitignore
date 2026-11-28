@@ -1,0 +1,31 @@
+# 敏感配置与环境变量（保留模板文件）
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境与字节码缓存
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 运行期生成物（日志、独立草稿、字体与字模缓存、扫码临时图片）
+logs/
+*.log
+drafts/
+data/
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.npz
+*qrcode*.png
+
+# 编辑器与操作系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

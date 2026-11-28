@@ -1,0 +1,15 @@
+# 北京师范大学 SPOC 学习辅助工具依赖
+# Python >= 3.9
+
+# 核心 HTTP 会话与配置管理
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# 课后习题 WebFont 动态加密字体本地破译（离屏渲染 + 向量化字形匹配）
+fonttools>=4.40.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# 可选：用于 `python main.py login --qrcode` 微信扫码获取凭证
+websocket-client>=1.7.0
+qrcode>=7.4.2
